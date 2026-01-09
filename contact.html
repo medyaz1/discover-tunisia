@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Discover Tunisia</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="nav_bar">
+        <div class="container nav_container">
+            <a class="nav_logo" href="index.html">Discover Tunisia</a>
+            <ul class="navigator">
+                <li class="nav_item"><a class="nav_link" href="index.html">Home</a></li>
+                <li class="nav_item"><a class="nav_link" href="destinations.html">Destinations</a></li>
+                <li class="nav_item"><a class="nav_link" href="activities.html">Activities</a></li>
+                <li class="nav_item"><a class="nav_link" href="food.html">Food</a></li>
+                <li class="nav_item"><a class="nav_link" href="hotels.html">Hotels</a></li>
+                <li class="nav_item"><a class="nav_link" href="tips.html">Travel Tips</a></li>
+                <li class="nav_item"><a class="nav_link" href="gallery.html">Gallery</a></li>
+                <li class="nav_item"><a class="nav_link" href="about.html">About</a></li>
+                <li class="nav_item"><a class="nav_link active" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="section-padding bg-light mt-5">
+        <div class="container text-center">
+            <h1 class="section-title">Contact Us</h1>
+            <p class="lead">Plan your trip or ask us anything.</p>
+        </div>
+    </header>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="contact-section">
+                <div class="contact-form-container">
+                    <h3>Get in Touch</h3>
+                    <form>
+                        <div class="form-group">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" class="form-input" id="name" placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-input" id="email" placeholder="name@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="destination" class="form-label">Interested Destination</label>
+                            <select class="form-select" id="destination">
+                                <option selected>Choose...</option>
+                                <option value="1">Tunis</option>
+                                <option value="2">Sousse</option>
+                                <option value="3">Djerba</option>
+                                <option value="4">Sahara</option>
+                                <option value="5">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-textarea" id="message" rows="4" placeholder="Your message..."></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+                <div class="location-container">
+                    <h3>Find Us</h3>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3190.943792485776!2d10.186984375756836!3d36.89168297222136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12e2cb7454c6ed51%3A0x683b3ab5a5582441!2sTEK-UP%20University!5e0!3m2!1sen!2stn" width="100%" height="300" allowfullscreen="" loading="lazy" class="map-frame"></iframe>
+                    <p class="address-text">Avenue Newton, Ariana, Tunisia</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Discover Tunisia. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activities - Discover Tunisia</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="nav_bar">
+        <div class="container nav_container">
+            <a class="nav_logo" href="index.html">Discover Tunisia</a>
+            <ul class="navigator">
+                <li class="nav_item"><a class="nav_link" href="index.html">Home</a></li>
+                <li class="nav_item"><a class="nav_link" href="destinations.html">Destinations</a></li>
+                <li class="nav_item"><a class="nav_link active" href="activities.html">Activities</a></li>
+                <li class="nav_item"><a class="nav_link" href="food.html">Food</a></li>
+                <li class="nav_item"><a class="nav_link" href="hotels.html">Hotels</a></li>
+                <li class="nav_item"><a class="nav_link" href="tips.html">Travel Tips</a></li>
+                <li class="nav_item"><a class="nav_link" href="gallery.html">Gallery</a></li>
+                <li class="nav_item"><a class="nav_link" href="about.html">About</a></li>
+                <li class="nav_item"><a class="nav_link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="section-padding bg-light mt-5">
+        <div class="container text-center">
+            <h1 class="section-title">Things to Do</h1>
+            <p class="lead">Unforgettable experiences await you in Tunisia.</p>
+        </div>
+    </header>
+
+    <section class="section-padding">
+        <div class="container">
+            
+            
+            <div class="activity-desert">
+                <div class="col-md-6">
+                    <img src="images/desert-safari.webp" class="img-fluid rounded shadow" alt="Desert Safari">
+                </div>
+                <div class="col-md-6">
+                    <h3>Desert Safari</h3>
+                    <p class="text-muted"><i class="fas fa-map-marker-alt me-2"></i>Sahara Desert (Douz, Tozeur)</p>
+                    <p>Embark on a thrilling adventure into the vast Sahara dunes. Ride camels at sunset, sleep under the stars in a Bedouin tent, or take a 4x4 off-road tour to visit the Star Wars film sets.</p>
+                    <a href="#booking-form" class="btn btn-primary">Book Experience</a>
+                </div>
+            </div>
+
+            
+            <div class="activity-beach">
+                <div class="col-md-6">
+                    <img src="images/beach-sport.png" class="img-fluid rounded shadow" alt="Beach Activities">
+                </div>
+                <div class="col-md-6">
+                    <h3>Beach & Water Sports</h3>
+                    <p class="text-muted"><i class="fas fa-map-marker-alt me-2"></i>Hammamet, Djerba, Sousse</p>
+                    <p>Enjoy the crystal-clear Mediterranean waters. Try jet skiing, parasailing, scuba diving, or simply relax on the pristine sandy beaches.</p>
+                    <a href="#booking-form" class="btn btn-primary">Book Experience</a>
+                </div>
+            </div>
+
+            
+            <div class="activity-history">
+                <div class="col-md-6">
+                    <img src="images/hist-toors.webp" class="img-fluid rounded shadow" alt="Historical Tours">
+                </div>
+                <div class="col-md-6">
+                    <h3>Historical Tours</h3>
+                    <p class="text-muted"><i class="fas fa-map-marker-alt me-2"></i>Carthage, El Jem, Dougga</p>
+                    <p>Step back in time and explore the ruins of the great Carthaginian Empire and Roman civilization. Visit the massive El Jem Amphitheatre and the ancient city of Dougga.</p>
+                    <a href="#booking-form" class="btn btn-primary">Book Experience</a>
+                </div>
+            </div>
+
+            
+            <div class="activity-culture">
+                <div class="col-md-6">
+                    <img src="images/medinatun.jpg" class="img-fluid rounded shadow" alt="Cultural Experiences">
+                </div>
+                <div class="col-md-6">
+                    <h3>Cultural Experiences</h3>
+                    <p class="text-muted"><i class="fas fa-map-marker-alt me-2"></i>Tunis Medina, Souks</p>
+                    <p>Get lost in the winding streets of the Medina. Shop for handmade crafts, carpets, and pottery in the bustling souks, and experience the warm hospitality of the locals.</p>
+                    <a href="#booking-form" class="btn btn-primary">Book Experience</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="booking-form" class="section-padding bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div class="card">
+                        <div class="card-header bg-primary text-white">
+                            <h3 class="mb-0">Book Experience</h3>
+                        </div>
+                        <div class="card-body">
+                            <form action="#" method="POST">
+                                <div class="mb-3">
+                                    <label for="activityName" class="form-label">Select Activity</label>
+                                    <select class="form-select" id="activityName" name="activityName" required>
+                                        <option value="" selected disabled>Choose an activity...</option>
+                                        <option value="Desert Safari">Desert Safari</option>
+                                        <option value="Beach & Water Sports">Beach & Water Sports</option>
+                                        <option value="Historical Tours">Historical Tours</option>
+                                        <option value="Cultural Experiences">Cultural Experiences</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="userName" class="form-label">Full Name</label>
+                                    <input type="text" class="form-control" id="userName" name="userName" placeholder="Enter your name" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="userEmail" class="form-label">Email address</label>
+                                    <input type="email" class="form-control" id="userEmail" name="userEmail" placeholder="name@example.com" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="bookingDate" class="form-label">Preferred Date</label>
+                                    <input type="date" class="form-control" id="bookingDate" name="bookingDate" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="guestCount" class="form-label">Number of Guests</label>
+                                    <input type="number" class="form-control" id="guestCount" name="guestCount" min="1" value="1" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="specialRequests" class="form-label">Special Requests</label>
+                                    <textarea class="form-control" id="specialRequests" name="specialRequests" rows="3"></textarea>
+                                </div>
+                                <div class="d-grid">
+                                    <button type="submit" class="btn btn-primary btn-lg">Confirm Booking</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Discover Tunisia. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
